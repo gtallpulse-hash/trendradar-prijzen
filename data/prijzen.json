@@ -1,5 +1,5 @@
 {
- "bijgewerkt_utc": "2026-12-05 12:28",
+ "bijgewerkt_utc": "2026-12-06 12:25",
  "bron": "Yahoo Finance via yfinance (onofficieel; controleer belangrijke cijfers)",
  "uitleg": {
   "koers": "laatste slotkoers in de munt van de beurs",
@@ -356,16 +356,16 @@
   "EURJPY=X": {
    "naam": "Euro in yen",
    "groep": "munt",
-   "datum": "2026-12-04",
-   "koers": 174.017,
-   "sma200": 182.318,
+   "datum": "2026-12-05",
+   "koers": 173.25,
+   "sma200": 182.2633,
    "boven_sma200": false,
-   "afstand_sma200_pct": -4.6,
-   "m1": -2.2,
-   "m3": -2.7,
+   "afstand_sma200_pct": -4.9,
+   "m1": -2.0,
+   "m3": -2.9,
    "j1": -4.9,
    "top_52w": 187.558,
-   "onder_top_pct": -7.2,
+   "onder_top_pct": -7.6,
    "munt": "JPY"
   },
   "EURKRW=X": {
@@ -493,7 +493,7 @@
    "groep": "idee",
    "datum": "2026-12-04",
    "koers": 785.17,
-   "sma200": 949.5259,
+   "sma200": 949.526,
    "boven_sma200": false,
    "afstand_sma200_pct": -17.3,
    "m1": -5.7,
