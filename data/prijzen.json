@@ -1,5 +1,5 @@
 {
- "bijgewerkt_utc": "2026-12-12 18:47",
+ "bijgewerkt_utc": "2026-12-13 18:16",
  "bron": "Yahoo Finance via yfinance (onofficieel; controleer belangrijke cijfers)",
  "uitleg": {
   "koers": "laatste slotkoers in de munt van de beurs",
@@ -312,15 +312,15 @@
    "naam": "Olieprijs (Brent)",
    "groep": "markt",
    "datum": "2026-12-11",
-   "koers": 84.77,
-   "sma200": 96.1527,
+   "koers": 83.04,
+   "sma200": 96.144,
    "boven_sma200": false,
-   "afstand_sma200_pct": -11.8,
-   "m1": -8.6,
-   "m3": -19.8,
-   "j1": 36.3,
+   "afstand_sma200_pct": -13.6,
+   "m1": -10.5,
+   "m3": -21.4,
+   "j1": 33.5,
    "top_52w": 118.35,
-   "onder_top_pct": -28.4,
+   "onder_top_pct": -29.8,
    "munt": "USD"
   },
   "GC=F": {
@@ -356,13 +356,13 @@
   "EURJPY=X": {
    "naam": "Euro in yen",
    "groep": "munt",
-   "datum": "2026-12-11",
-   "koers": 173.865,
-   "sma200": 182.0949,
+   "datum": "2026-12-13",
+   "koers": 173.787,
+   "sma200": 182.0511,
    "boven_sma200": false,
    "afstand_sma200_pct": -4.5,
-   "m1": -1.9,
-   "m3": -2.5,
+   "m1": -1.6,
+   "m3": -3.0,
    "j1": -5.8,
    "top_52w": 187.558,
    "onder_top_pct": -7.3,
@@ -431,7 +431,17 @@
   "TSM": {
    "naam": "TSMC (meetbedrijf AI)",
    "groep": "thema",
-   "fout": "te weinig koersen"
+   "datum": "2026-12-11",
+   "koers": 330.97,
+   "sma200": 400.1112,
+   "boven_sma200": false,
+   "afstand_sma200_pct": -17.3,
+   "m1": -19.7,
+   "m3": -20.4,
+   "j1": 8.2,
+   "top_52w": 484.2918,
+   "onder_top_pct": -31.7,
+   "munt": "USD"
   },
   "MU": {
    "naam": "Micron (meetbedrijf AI)",
@@ -474,7 +484,7 @@
    "m1": -16.5,
    "m3": -27.4,
    "j1": -5.1,
-   "top_52w": 375.8577,
+   "top_52w": 375.8578,
    "onder_top_pct": -54.2,
    "munt": "USD"
   },
