@@ -1,5 +1,5 @@
 {
- "bijgewerkt_utc": "2026-12-19 09:33",
+ "bijgewerkt_utc": "2026-12-20 09:40",
  "bron": "Yahoo Finance via yfinance (onofficieel; controleer belangrijke cijfers)",
  "uitleg": {
   "koers": "laatste slotkoers in de munt van de beurs",
@@ -312,15 +312,15 @@
    "naam": "Olieprijs (Brent)",
    "groep": "markt",
    "datum": "2026-12-18",
-   "koers": 90.02,
-   "sma200": 96.3296,
+   "koers": 87.8,
+   "sma200": 96.3185,
    "boven_sma200": false,
-   "afstand_sma200_pct": -6.6,
-   "m1": -2.1,
-   "m3": -10.3,
-   "j1": 50.8,
+   "afstand_sma200_pct": -8.8,
+   "m1": -4.5,
+   "m3": -12.5,
+   "j1": 47.1,
    "top_52w": 118.35,
-   "onder_top_pct": -23.9,
+   "onder_top_pct": -25.8,
    "munt": "USD"
   },
   "GC=F": {
@@ -356,7 +356,7 @@
   "EURJPY=X": {
    "naam": "Euro in yen",
    "groep": "munt",
-   "datum": "2026-12-19",
+   "datum": "2026-12-20",
    "koers": 172.305,
    "sma200": 181.8027,
    "boven_sma200": false,
@@ -386,7 +386,7 @@
   "EURGBP=X": {
    "naam": "Euro in Britse pond",
    "groep": "munt",
-   "datum": "2026-12-19",
+   "datum": "2026-12-20",
    "koers": 0.8352,
    "sma200": 0.8548,
    "boven_sma200": false,
@@ -493,7 +493,7 @@
    "groep": "idee",
    "datum": "2026-12-18",
    "koers": 817.66,
-   "sma200": 943.8062,
+   "sma200": 943.8061,
    "boven_sma200": false,
    "afstand_sma200_pct": -13.4,
    "m1": 5.9,
